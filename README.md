@@ -71,3 +71,16 @@ auren-server
 | `memory_recall` | Instant AST symbol lookup, call graphs, diff blast radius, session turns, & persistent lore (`pi-mm`) |
 | `memory_record` | Commit verified invariants, standing directives, and bug resolutions to persistent memory (`pi-mm`) |
 | `bg_run` | Execute long-running test suites and builds asynchronously |
+
+---
+
+## Included Templates
+
+- [`settings.json`](settings.json) / [`templates/settings.json`](templates/settings.json) — Pre-configured Pi package list and compaction defaults.
+- [`templates/setup.sh`](templates/setup.sh) — Automated CLI installation and `~/.pi/agent/settings.json` bootstrap script.
+- [`templates/AGENTS.md`](templates/AGENTS.md) — Starter agent instruction template.
+- [`templates/pi-vcc-config.json`](templates/pi-vcc-config.json) — Default `pi-vcc` configuration.
+
+## License
+
+BSD-2-Clause — See [`LICENSE`](LICENSE).
