@@ -1,0 +1,14 @@
+name: ci
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  docs:
+    uses: tty-pt/ci/.github/workflows/docs.yml@main
+    with:
+      name: pi-instruct
+    secrets: inherit
