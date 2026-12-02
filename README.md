@@ -31,32 +31,32 @@ Pi automatically downloads, installs, and configures all extensions on first sta
 
 ## Core Repositories
 
-- **[pi-mm](https://github.com/tty-pt/pi-mm)** — Unified two-tier persistent memory (`scope: "persistent"`), ephemeral session recall & mipmap compaction (`scope: "session"`), and AST code intelligence (`scope: "code"`) powered by native C engines ([libmm](https://github.com/tty-pt/libmm), [libcorm](https://github.com/tty-pt/libcorm), [libsepal](https://github.com/tty-pt/libsepal), [liblemma](https://github.com/tty-pt/liblemma), [libislet](https://github.com/tty-pt/libislet), [libjoint](https://github.com/tty-pt/libjoint)). Replaces grep and LSP with instant AST symbol resolution, call graphs, diff blast radius, fault diagnosis, counterfactual guardrails, and cross-session memory.
-- **[axil-auren](https://github.com/tty-pt/axil-auren)** — Local C embedding & reflex daemon on port 4242 (automatically provisioned via `@tty-pt/axil` + `@tty-pt/auren` prebuilds). Evaluates intent and reflex decisions via SIMD cosine dot products in ~5 ms with zero decode tokens and $0 API cost.
+- **[pi-mm](https://github.com/tty-pt/pi-mm)** — Open-source (BSD-2-Clause) Pi adapter providing unified two-tier persistent memory (`scope: "persistent"`), ephemeral session recall & mipmap compaction (`scope: "session"`), and AST code intelligence (`scope: "code"`), backed by the proprietary/licensed [libmm](https://tty.pt/software/libmm) engine and open-source native C axes ([libcorm](https://github.com/tty-pt/libcorm), [libsepal](https://github.com/tty-pt/libsepal), [liblemma](https://github.com/tty-pt/liblemma), [libislet](https://github.com/tty-pt/libislet), [libjoint](https://github.com/tty-pt/libjoint)). Replaces grep and LSP with instant AST symbol resolution, call graphs, diff blast radius, fault diagnosis, counterfactual guardrails, and cross-session memory.
+- **[axil-auren](https://tty.pt/software/axil-auren)** — Proprietary (free-to-use) local C embedding & reflex daemon on port 4242. Evaluates intent and reflex decisions via SIMD cosine dot products in ~5 ms with zero decode tokens and $0 API cost.
 - *Note: `pi-quest` has been retired/deactivated; multi-step task tracking now uses the built-in `todo` workflow paired with `pi-mm` persistent memory and worktree stigmergy.*
 
 ---
 
-## Optional: System-Wide Native Package Installation (`axil-auren` & `libmm`)
+## Optional: System-Wide Native Package Installation (`axil` & open-source C axes)
 
-`pi-mm` bundles `@tty-pt/*` npm prebuilds out of the box (published to npm and `https://tty.pt/npm/`) and automatically launches a shared background daemon at `http://127.0.0.1:4242`. You can also install the native OS packages system-wide:
+You can install the open-source `axil` host and C axes system-wide via the tty.pt package repositories (proprietary engines `axil-auren` and `libmm` are distributed separately under their respective licenses):
 
 ```bash
 # Ubuntu / Debian / WSL2:
 wget -qO- https://tty.pt/apt/keyrings/archive-key.gpg | sudo tee /etc/apt/keyrings/ttypt.asc > /dev/null
 echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/ttypt.asc] https://tty.pt/deb stable main" | sudo tee /etc/apt/sources.list.d/ttypt.list
-sudo apt update && sudo apt install -y axil axil-auren libmm
+sudo apt update && sudo apt install -y axil libcorm libjoint liblemma libsepal libislet
 
 # macOS (Homebrew):
 brew tap tty-pt/tap https://github.com/tty-pt/tap.git
-brew install axil axil-auren libmm
+brew install axil libcorm libjoint liblemma libsepal libislet
 ```
 
-Start the daemon manually if desired (defaults to `bge-base` for embeddings and decision judging):
+Start the local embedding daemon manually if `axil-auren` is installed (defaults to `bge-base` for embeddings and decision judging):
 ```bash
 auren-server
 ```
-*(If `axil-auren` is not running, extensions automatically start it or fall back to deterministic local heuristics without crashing).*
+*(If `axil-auren` is not running, extensions automatically fall back to deterministic local heuristics without crashing).*
 
 ---
 
