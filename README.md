@@ -1,3 +1,5 @@
+> **Archived:** This repository has been retired and consolidated into **[tty-pt/pi-mm](https://github.com/tty-pt/pi-mm)**, which now includes the minimal Pi `settings.json` quickstart directly in its README.
+
 # Autonomous Pi Coding Stack
 
 A disciplined, autonomous engineering harness built on [Pi Coding Agent](https://github.com/earendil-works/pi-coding-agent).
