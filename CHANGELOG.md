@@ -6,9 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- **Automated Software Docs Publishing (`.github/workflows/ci.yml`)**:
+  - Added CI workflow calling `tty-pt/ci/.github/workflows/docs.yml@main` to publish repository documentation on release tags (`e9ea4fc`).
+
 ### Changed
 - **Documentation (`README.md`)**:
-  - Updated `README.md` to document `libmm`, standalone `@tty-pt/*` npm prebuilds, `pi-mm` two-tier persistent/session/code scopes, and the `Alt + J` `/quest` toggle workflow matching `settings.json` and `templates/` (`ed7c71b`).
+  - Updated `README.md` for `pi-mm` two-tier persistent/session/code scopes, retired `pi-quest` in favor of built-in `todo` + `pi-mm`, and clarified proprietary licensing and separate distribution for `libmm` and `axil-auren` (`ed7c71b`, `e9ea4fc`).
 
 ## [1.0.0] - 2026-10-30
 
